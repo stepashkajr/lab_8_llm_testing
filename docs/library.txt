@@ -1,0 +1,5 @@
+The university library opens at 9:00 and closes at 18:00
+from Monday to Friday. It is closed on Saturday and Sunday.
+Students can borrow up to five books for fourteen days.
+To borrow books, students must show their student ID.
+The reading room has twenty seats.
